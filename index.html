@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A212562_ZahirahFaqihah_DrNorizal_Project2 | e-Portfolio</title>
+  <style>
+    :root {
+      --bg: #fbf7f4;
+      --surface: #ffffff;
+      --surface-soft: #f6eef2;
+      --primary: #5e3a58;
+      --primary-deep: #3d2439;
+      --accent: #b86f83;
+      --gold: #c29d6d;
+      --text: #342832;
+      --muted: #6e5e6b;
+      --border: #e6d7dc;
+      --radius: 14px;
+      --shadow: 0 10px 30px rgba(61, 36, 57, 0.06);
+      --serif: "Georgia", "Times New Roman", Times, serif;
+      --sans: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--serif);
+      background:
+        radial-gradient(circle at top left, #f5e6ec 0%, transparent 45%),
+        radial-gradient(circle at bottom right, #efe6f5 0%, transparent 45%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    /* Sticky Editorial Navigation */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(251, 247, 244, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 0.95rem 1.5rem;
+    }
+
+    .nav-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .brand {
+      font-family: var(--serif);
+      font-style: italic;
+      font-weight: 700;
+      font-size: 1.25rem;
+      color: var(--primary-deep);
+      text-decoration: none;
+      letter-spacing: 0.3px;
+    }
+
+    .brand span {
+      font-style: normal;
+      font-weight: 400;
+      color: var(--accent);
+      font-size: 1rem;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 1.15rem;
+      list-style: none;
+      font-family: var(--sans);
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      padding: 0.25rem 0;
+      border-bottom: 1px solid transparent;
+      transition: all 0.25s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary-deep);
+      border-bottom-color: var(--accent);
+    }
+
+    /* Hero / Header */
+    header {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 4.5rem 1.5rem 2.75rem;
+      text-align: center;
+    }
+
+    .eyebrow {
+      font-family: var(--sans);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+
+    header h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.1rem, 4.6vw, 3.4rem);
+      font-weight: 400;
+      color: var(--primary-deep);
+      letter-spacing: -0.3px;
+      line-height: 1.2;
+      margin-bottom: 0.65rem;
+    }
+
+    header h1 em {
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    .uni-line {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 1rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .divider {
+      width: 64px;
+      height: 1px;
+      background: var(--gold);
+      margin: 1.5rem auto;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      color: var(--text);
+      max-width: 740px;
+      margin: 0 auto 2rem;
+    }
+
+    .profile-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem 1.5rem;
+      margin-top: 1rem;
+      font-family: var(--sans);
+    }
+
+    .meta-item {
+      font-size: 0.85rem;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 0.45rem 1.15rem;
+      border-radius: 999px;
+      box-shadow: 0 4px 12px rgba(61, 36, 57, 0.04);
+    }
+
+    .meta-item strong {
+      color: var(--primary-deep);
+    }
+
+    .sdg-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 2rem 2.25rem;
+      box-shadow: var(--shadow);
+      margin-top: 2.5rem;
+      text-align: left;
+    }
+
+    .sdg-card .sdg-label {
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+    }
+
+    .sdg-card h3 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-style: italic;
+      color: var(--primary-deep);
+      font-size: 1.45rem;
+      margin-bottom: 0.6rem;
+    }
+
+    /* Main Sections */
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.5rem 4.5rem;
+    }
+
+    section {
+      padding-top: 4rem;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 2.25rem;
+    }
+
+    .section-eyebrow {
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+    }
+
+    .section-title {
+      font-family: var(--serif);
+      font-size: 2rem;
+      font-weight: 400;
+      color: var(--primary-deep);
+      margin-bottom: 0.4rem;
+    }
+
+    .section-desc {
+      color: var(--muted);
+      font-size: 0.96rem;
+      font-style: italic;
+    }
+
+    /* Grid & Cards */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .info-box,
+    .card,
+    .reflection-box,
+    .resources-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      box-shadow: var(--shadow);
+    }
+
+    .info-box h3 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-style: italic;
+      color: var(--primary-deep);
+      font-size: 1.35rem;
+      margin-bottom: 0.85rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .info-box ol {
+      padding-left: 1.3rem;
+      font-size: 0.95rem;
+    }
+
+    .info-box li {
+      margin-bottom: 0.65rem;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      gap: 0.95rem;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 36px rgba(61, 36, 57, 0.1);
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.6rem;
+    }
+
+    .card h3 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: 1.25rem;
+      color: var(--primary-deep);
+    }
+
+    .card-tag {
+      font-family: var(--sans);
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--surface-soft);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+    }
+
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #231721;
+      border: 1px solid var(--border);
+    }
+
+    .video-wrapper iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .video-placeholder {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1.25rem;
+      color: #fbf7f4;
+      background: linear-gradient(135deg, #4b2d47 0%, #8c5267 100%);
+    }
+
+    .video-placeholder span {
+      font-size: 1.7rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .video-placeholder p {
+      font-size: 0.92rem;
+      font-style: italic;
+      opacity: 0.92;
+    }
+
+    .card p {
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+
+    .muted-label {
+      font-style: italic;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 0.65rem 1.25rem;
+      border-radius: 999px;
+      margin-top: auto;
+      width: fit-content;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary-deep);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent);
+    }
+
+    .btn-disabled {
+      background: var(--surface-soft);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      cursor: default;
+    }
+
+    /* Reflection */
+    .reflection-box {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 2.25rem 2.5rem;
+      border-left: 3px solid var(--gold);
+    }
+
+    .reflection-box p + p {
+      margin-top: 1rem;
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.7rem;
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    .skill-pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--primary-deep);
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 0.94rem;
+      padding: 0.5rem 1.25rem;
+      border-radius: 999px;
+      box-shadow: 0 4px 12px rgba(61, 36, 57, 0.04);
+    }
+
+    /* Resources */
+    .resources-box {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 2rem 2.25rem 2rem 3rem;
+    }
+
+    .resources-box li {
+      margin-bottom: 0.65rem;
+      font-size: 0.95rem;
+    }
+
+    code {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 0.85em;
+      background: var(--surface-soft);
+      color: var(--primary-deep);
+      padding: 0.1rem 0.35rem;
+      border-radius: 4px;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    footer strong {
+      color: var(--primary-deep);
+      font-weight: 700;
+    }
+
+    footer .footer-sub {
+      font-style: italic;
+      margin-top: 0.25rem;
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 640px) {
+      .nav-container,
+      .nav-links {
+        justify-content: center;
+      }
+      header {
+        padding-top: 3rem;
+      }
+      .reflection-box {
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Navigation -->
+  <nav aria-label="Primary Navigation">
+    <div class="nav-container">
+      <a href="#home" class="brand">LunaCycle <span>e-Portfolio</span></a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#labs">Labs</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#reflection">Reflection</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#resources">Resources</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero / Student Profile -->
+  <header id="home">
+    <p class="eyebrow">TTTM2213 &bull; Mobile Application Programming &bull; SDG 3</p>
+    <h1>Zahirah Faqihah <em>Binti Zulfakar</em></h1>
+    <p class="uni-line">Faculty of Information Science and Technology, Universiti Kebangsaan Malaysia (UKM)</p>
+    <div class="divider"></div>
+    <p class="subtitle">
+      Menstrual health is an essential component of overall physical, mental, and reproductive well-being. <strong>LunaCycle</strong> is a Jetpack Compose-based Android application designed to provide an intuitive, accessible, and privacy-first menstrual cycle tracker that empowers users to monitor their cycles, log daily symptoms, and view personalized health insights.
+    </p>
+
+    <div class="profile-meta">
+      <div class="meta-item"><strong>Matric No:</strong> A212562</div>
+      <div class="meta-item"><strong>Group:</strong> 3CS-NT</div>
+      <div class="meta-item"><strong>Lecturer:</strong> Dr. Norizal</div>
+    </div>
+
+    <div class="sdg-card">
+      <p class="sdg-label">Sustainable Development Goal Alignment</p>
+      <h3>SDG 3: Good Health and Well-Being (Target 3.7)</h3>
+      <p>
+        LunaCycle directly supports United Nations <strong>SDG 3: Good Health and Well-Being</strong>, specifically aligning with <strong>Target 3.7</strong>, which emphasizes universal access to sexual and reproductive healthcare services, health education, and self-care awareness. By equipping users with clear cycle visibility, symptom tracking, and daily hydration and self-care reminders in an offline-first environment, LunaCycle promotes proactive personal health literacy and reproductive well-being.
+      </p>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Overview -->
+    <section id="overview">
+      <div class="section-header">
+        <p class="section-eyebrow">Chapter I</p>
+        <h2 class="section-title">Background, Problem &amp; Objectives</h2>
+        <p class="section-desc">Understanding the four phases—Menstrual, Follicular, Ovulatory, and Luteal—to build healthier daily routines.</p>
+      </div>
+
+      <div class="grid">
+        <div class="info-box">
+          <h3>Problem Statement</h3>
+          <ol>
+            <li><strong>Lack of Cycle Predictability &amp; Phase Awareness:</strong> Relying on memory or scattered notes makes it difficult to determine average period duration, predict upcoming dates, or recognize current hormonal phases.</li>
+            <li><strong>Fragmented Mood &amp; Symptom Documentation:</strong> Without recording cramps, fatigue, and emotional fluctuations alongside cycle dates, users cannot spot recurring health patterns or receive timely phase-specific guidance.</li>
+            <li><strong>Data Privacy &amp; Usability Barriers:</strong> Many commercial apps feature cluttered interfaces, paywalled insights, or mandatory cloud accounts storing sensitive reproductive health data on external servers.</li>
+          </ol>
+        </div>
+
+        <div class="info-box">
+          <h3>Project Objectives</h3>
+          <ol>
+            <li>Design an interactive <strong>28-day visual cycle dial</strong> and monthly calendar that automatically calculates menstrual phases and predicts upcoming period dates.</li>
+            <li>Implement a centralized <strong>daily mood and symptom logging module</strong> linked directly to cycle dates and hormonal phases.</li>
+            <li>Provide structured <strong>health analytics and self-care guidance</strong> via period duration and cycle length bar charts alongside daily wellness reminders.</li>
+            <li>Ensure <strong>data privacy and seamless state management</strong> using unidirectional data flow (<code>LunaCycleUiState</code> &amp; <code>LunaCycleViewModel</code> with <code>StateFlow</code>) across interconnected screens.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Labs -->
+    <section id="labs">
+      <div class="section-header">
+        <p class="section-eyebrow">Chapter II</p>
+        <h2 class="section-title">Lab Submissions (Labs 1 – 5)</h2>
+        <p class="section-desc">Progressive hands-on exercises from declarative UI to offline Room Database persistence.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="card-header">
+            <h3>Lab 1: UI Design</h3>
+            <span class="card-tag">Jetpack Compose</span>
+          </div>
+          <div class="video-wrapper">
+            <iframe
+              src="https://www.youtube.com/embed/KxSaPdgqolw"
+              title="Lab 1 UI Demo Video"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <p><span class="muted-label">Description:</span> Built foundational declarative user interfaces using Jetpack Compose layouts such as Column, Row, Box, Text, and Image.</p>
+          <p><span class="muted-label">Reflection:</span> This lab helped me understand how Compose thinks in functions rather than XML layouts. Learning spacing, alignment, and modifiers gave me confidence to structure clean mobile screens.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3>Lab 2: Interaction &amp; State</h3>
+            <span class="card-tag">State Management</span>
+          </div>
+          <div class="video-wrapper">
+            <iframe
+              src="https://www.youtube.com/embed/kdwENUUG7DQ"
+              title="Lab 2 Interaction Demo Video"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <p><span class="muted-label">Description:</span> Implemented interactive UI elements using remember, mutableStateOf, text inputs, and dynamic button actions.</p>
+          <p><span class="muted-label">Reflection:</span> Seeing the UI automatically recompose when state changes made Android development click for me. It taught me how to turn static screens into responsive experiences.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3>Lab 3: Material Design 3</h3>
+            <span class="card-tag">Theming &amp; UX</span>
+          </div>
+          <div class="video-wrapper">
+            <iframe
+              src="https://www.youtube.com/embed/F_QC2UlQQXg"
+              title="Lab 3 Material Design Demo Video"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <p><span class="muted-label">Description:</span> Applied Material Design 3 color schemes, typography, elevated cards, shapes, and visual hierarchy for a polished look.</p>
+          <p><span class="muted-label">Reflection:</span> Good visual design is just as important as working logic. Creating a cohesive pastel lavender and rose palette inspired the calming aesthetic of my LunaCycle app.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3>Lab 4: Navigation</h3>
+            <span class="card-tag">Multi-Screen Flow</span>
+          </div>
+          <div class="video-wrapper">
+            <iframe
+              src="https://www.youtube.com/embed/6Zd0T9T--Yk"
+              title="Lab 4 Navigation Demo Video"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <p><span class="muted-label">Description:</span> Connected multiple screens with Jetpack Navigation Compose, NavHost, bottom navigation, and shared ViewModel state.</p>
+          <p><span class="muted-label">Reflection:</span> Managing routes and preserving state across tabs was a big step up in complexity. This lab directly shaped the multi-tab structure used in both Project 1 and Project 2.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3>Lab 5: Room Database</h3>
+            <span class="card-tag">Local Persistence</span>
+          </div>
+          <div class="video-wrapper">
+            <iframe
+              src="https://www.youtube.com/embed/cTwXbwauoH0"
+              title="Lab 5 Room Database Demo Video"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <p><span class="muted-label">Description:</span> Implemented offline SQLite persistence using Room Entity, DAO, Database, Repository, and Kotlin Flow.</p>
+          <p><span class="muted-label">Reflection:</span> Storing data permanently on the device so logs survive app restarts made my app feel truly real. Separating database logic into Entity, DAO, and Repository also improved code cleanliness.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <div class="section-header">
+        <p class="section-eyebrow">Chapter III</p>
+        <h2 class="section-title">Project Submissions</h2>
+        <p class="section-desc">Building and upgrading LunaCycle: A Privacy-Focused Menstrual Health and Cycle Tracking Application.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="card-header">
+            <h3>Project 1: LunaCycle (Core App)</h3>
+            <span class="card-tag">5 Screens &bull; Lab 4+</span>
+          </div>
+          <div class="video-wrapper">
+            <iframe
+              src="https://www.youtube.com/embed/Jy0Tee6IX78"
+              title="Project 1 VSR Video"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <p><span class="muted-label">Problem Statement:</span> Consolidating visual cycle phase tracking, centralized mood and symptom logging, automated period prediction, and actionable wellness insights into a single offline-first, privacy-preserving app.</p>
+          <p><span class="muted-label">Lessons Learned:</span> I learned how to combine Navigation Compose with a unified unidirectional data flow (<code>LunaCycleUiState</code> and <code>LunaCycleViewModel</code> with <code>StateFlow</code>) to keep all five screens synchronized without exposing sensitive data to external servers.</p>
+          <a href="#" class="btn btn-disabled">GitHub Repo (Add Link Later)</a>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3>Project 2: LunaCycle (Connected)</h3>
+            <span class="card-tag">7 Screens &bull; API &bull; Sensor &bull; Cloud</span>
+          </div>
+          <div class="video-wrapper">
+            <div class="video-placeholder">
+              <span>&#10024;</span>
+              <p>Project 2 VSR Video Coming Soon<br />Replace with your YouTube embed link once uploaded.</p>
+            </div>
+          </div>
+          <p><span class="muted-label">Problem Statement:</span> Extending Project 1 with offline Room Database persistence, live wellness advice via REST API (Retrofit), accelerometer-based “Shake for Comfort” cards, and an optional Firebase Firestore Sisterhood Cloud community wall.</p>
+          <p><span class="muted-label">Lessons Learned:</span> Integrating four technical pillars taught me how to isolate multi-user account data by email, validate Firebase Auth credentials cleanly, handle asynchronous API and Firestore callbacks, and register hardware sensor lifecycles safely in Compose.</p>
+          <a href="#" class="btn btn-disabled">GitHub Repo (Add Link Later)</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Reflection -->
+    <section id="reflection">
+      <div class="section-header">
+        <p class="section-eyebrow">Chapter IV</p>
+        <h2 class="section-title">Reflection &amp; Learning Journey</h2>
+        <p class="section-desc">Growth from Lab 1 to Project 2, technical challenges, and SDG 3 impact.</p>
+      </div>
+      <div class="reflection-box">
+        <p>
+          Looking back from Lab 1 to Project 2, my biggest growth has been moving from designing simple static screens to architecting a full-stack Android application using MVVM, Jetpack Compose, Room Database, Retrofit, hardware sensors, and Firebase. Each lab built logically on the previous one, turning intimidating concepts into practical building blocks I could combine in <strong>LunaCycle</strong>.
+        </p>
+        <p>
+          One of the most valuable challenges I overcame in Project 2 was keeping multi-user data strictly isolated per account across both Room Database and SharedPreferences, while syncing optional community tips in real time with Firebase Firestore. Through this project, I gained a deeper appreciation for how mobile technology can meaningfully support <strong>SDG 3: Good Health and Well-Being (Target 3.7)</strong> by giving users both private self-care tracking and a supportive community space.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <div class="section-header">
+        <p class="section-eyebrow">Chapter V</p>
+        <h2 class="section-title">Skills &amp; Tech Stack</h2>
+        <p class="section-desc">Technologies and tools practiced throughout TTTM2213.</p>
+      </div>
+      <div class="skills-grid">
+        <span class="skill-pill">Kotlin</span>
+        <span class="skill-pill">Jetpack Compose</span>
+        <span class="skill-pill">Material Design 3</span>
+        <span class="skill-pill">Navigation Compose</span>
+        <span class="skill-pill">MVVM &amp; StateFlow</span>
+        <span class="skill-pill">Room Database</span>
+        <span class="skill-pill">SharedPreferences</span>
+        <span class="skill-pill">Retrofit &amp; Gson</span>
+        <span class="skill-pill">Firebase Auth</span>
+        <span class="skill-pill">Cloud Firestore</span>
+        <span class="skill-pill">Accelerometer API</span>
+        <span class="skill-pill">Git &amp; GitHub Pages</span>
+      </div>
+    </section>
+
+    <!-- Resources -->
+    <section id="resources">
+      <div class="section-header">
+        <p class="section-eyebrow">Chapter VI</p>
+        <h2 class="section-title">Resources &amp; References</h2>
+        <p class="section-desc">Libraries, APIs, and assistance acknowledged in developing this project.</p>
+      </div>
+      <div class="resources-box">
+        <ul>
+          <li><strong>Android Developers Documentation:</strong> Jetpack Compose, Navigation, ViewModel, and Room Persistence Library.</li>
+          <li><strong>AdviceSlip Public REST API:</strong> <code>https://api.adviceslip.com/</code> for live daily wellness advice via Retrofit.</li>
+          <li><strong>Firebase by Google:</strong> Firebase Authentication and Cloud Firestore for account management and community tips.</li>
+          <li><strong>Android Sensor Framework:</strong> <code>SensorManager</code> and <code>Sensor.TYPE_ACCELEROMETER</code> for the “Shake for Comfort” feature.</li>
+          <li><strong>AI Assistance Acknowledgement:</strong> AI tools (Gemini) were used for debugging assistance, code refactoring ideas, and generating the responsive HTML structure for this e-Portfolio.</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p><strong>Zahirah Faqihah Binti Zulfakar</strong> (A212562) &bull; Group 3CS-NT &bull; Lecturer: Dr. Norizal</p>
+    <p class="footer-sub">&copy; 2026 LunaCycle e-Portfolio &bull; Universiti Kebangsaan Malaysia (UKM) &bull; SDG 3 (Target 3.7)</p>
+  </footer>
+
+</body>
+</html>
