@@ -1,3 +1,8 @@
+Here is the complete, updated **`index.html`** ready to copy and paste—with your **GitHub Repository links** already wired into both Project buttons and the footer.
+
+Replace everything in `C:\xampp\ProjectMobileA212562\index.html`, save with **`Ctrl + S`**, and re-upload it to GitHub.
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -495,6 +500,16 @@
       font-size: 0.85rem;
     }
 
+    footer a {
+      color: var(--primary-deep);
+      text-decoration: none;
+      border-bottom: 1px solid var(--accent);
+    }
+
+    footer a:hover {
+      color: var(--accent);
+    }
+
     @media (max-width: 640px) {
       .nav-container,
       .nav-links {
@@ -558,29 +573,17 @@
     <section id="overview">
       <div class="section-header">
         <p class="section-eyebrow">Chapter I</p>
-        <h2 class="section-title">Background, Problem &amp; Objectives</h2>
+        <h2 class="section-title">Background &amp; Problem Statement</h2>
         <p class="section-desc">Understanding the four phases—Menstrual, Follicular, Ovulatory, and Luteal—to build healthier daily routines.</p>
       </div>
 
-      <div class="grid">
-        <div class="info-box">
-          <h3>Problem Statement</h3>
-          <ol>
-            <li><strong>Lack of Cycle Predictability &amp; Phase Awareness:</strong> Relying on memory or scattered notes makes it difficult to determine average period duration, predict upcoming dates, or recognize current hormonal phases.</li>
-            <li><strong>Fragmented Mood &amp; Symptom Documentation:</strong> Without recording cramps, fatigue, and emotional fluctuations alongside cycle dates, users cannot spot recurring health patterns or receive timely phase-specific guidance.</li>
-            <li><strong>Data Privacy &amp; Usability Barriers:</strong> Many commercial apps feature cluttered interfaces, paywalled insights, or mandatory cloud accounts storing sensitive reproductive health data on external servers.</li>
-          </ol>
-        </div>
-
-        <div class="info-box">
-          <h3>Project Objectives</h3>
-          <ol>
-            <li>Design an interactive <strong>28-day visual cycle dial</strong> and monthly calendar that automatically calculates menstrual phases and predicts upcoming period dates.</li>
-            <li>Implement a centralized <strong>daily mood and symptom logging module</strong> linked directly to cycle dates and hormonal phases.</li>
-            <li>Provide structured <strong>health analytics and self-care guidance</strong> via period duration and cycle length bar charts alongside daily wellness reminders.</li>
-            <li>Ensure <strong>data privacy and seamless state management</strong> using unidirectional data flow (<code>LunaCycleUiState</code> &amp; <code>LunaCycleViewModel</code> with <code>StateFlow</code>) across interconnected screens.</li>
-          </ol>
-        </div>
+      <div class="info-box" style="max-width: 860px; margin: 0 auto;">
+        <h3>Problem Statement</h3>
+        <ol>
+          <li><strong>Lack of Cycle Predictability &amp; Phase Awareness:</strong> Relying on memory or scattered notes makes it difficult to determine average period duration, predict upcoming dates, or recognize current hormonal phases.</li>
+          <li><strong>Fragmented Mood &amp; Symptom Documentation:</strong> Without recording cramps, fatigue, and emotional fluctuations alongside cycle dates, users cannot spot recurring health patterns or receive timely phase-specific guidance.</li>
+          <li><strong>Data Privacy &amp; Usability Barriers:</strong> Many commercial apps feature cluttered interfaces, paywalled insights, or mandatory cloud accounts storing sensitive reproductive health data on external servers.</li>
+        </ol>
       </div>
     </section>
 
@@ -704,7 +707,7 @@
           </div>
           <p><span class="muted-label">Problem Statement:</span> Consolidating visual cycle phase tracking, centralized mood and symptom logging, automated period prediction, and actionable wellness insights into a single offline-first, privacy-preserving app.</p>
           <p><span class="muted-label">Lessons Learned:</span> I learned how to combine Navigation Compose with a unified unidirectional data flow (<code>LunaCycleUiState</code> and <code>LunaCycleViewModel</code> with <code>StateFlow</code>) to keep all five screens synchronized without exposing sensitive data to external servers.</p>
-          <a href="#" class="btn btn-disabled">GitHub Repo (Add Link Later)</a>
+          <a href="https://github.com/a212562/a212562_LunaCycle.github.io" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View on GitHub</a>
         </article>
 
         <article class="card">
@@ -720,7 +723,7 @@
           </div>
           <p><span class="muted-label">Problem Statement:</span> Extending Project 1 with offline Room Database persistence, live wellness advice via REST API (Retrofit), accelerometer-based “Shake for Comfort” cards, and an optional Firebase Firestore Sisterhood Cloud community wall.</p>
           <p><span class="muted-label">Lessons Learned:</span> Integrating four technical pillars taught me how to isolate multi-user account data by email, validate Firebase Auth credentials cleanly, handle asynchronous API and Firestore callbacks, and register hardware sensor lifecycles safely in Compose.</p>
-          <a href="#" class="btn btn-disabled">GitHub Repo (Add Link Later)</a>
+          <a href="https://github.com/a212562/a212562_LunaCycle.github.io" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View on GitHub</a>
         </article>
       </div>
     </section>
@@ -787,8 +790,13 @@
 
   <footer>
     <p><strong>Zahirah Faqihah Binti Zulfakar</strong> (A212562) &bull; Group 3CS-NT &bull; Lecturer: Dr. Norizal</p>
-    <p class="footer-sub">&copy; 2026 LunaCycle e-Portfolio &bull; Universiti Kebangsaan Malaysia (UKM) &bull; SDG 3 (Target 3.7)</p>
+    <p class="footer-sub">
+      &copy; 2026 LunaCycle e-Portfolio &bull; Universiti Kebangsaan Malaysia (UKM) &bull; SDG 3 (Target 3.7) &bull;
+      <a href="https://github.com/a212562/a212562_LunaCycle.github.io" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+    </p>
   </footer>
 
 </body>
 </html>
+
+```
